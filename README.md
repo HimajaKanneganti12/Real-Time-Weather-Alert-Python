@@ -26,14 +26,22 @@ pip install requests
 python weather_alert.py
 4.Enter a city name when prompted (or type exit to close the program).
 
-Enter city name (or type 'exit' to quit): Hyderabad
+python weather_alert.py
+Enter city name (or type 'exit' to quit): Guntur
 
---- Live Weather for Hyderabad, India ---
-Temperature : 32.5°C
-Wind Speed : 14.2 km/h
+--- Live Weather for Guntur, India ---
+Temperature : 29.9°C
+Wind Speed  : 1.8 km/h
 Weather conditions are normal.
 ------------------------------------------
 
+Enter city name (or type 'exit' to quit): quit
+
+--- Live Weather for Quito, Ecuador ---
+Temperature : 10.2°C
+Wind Speed  : 5.7 km/h
+ALERT: Cold weather conditions.
+------------------------------------------
 
 🙏 Credits
 
